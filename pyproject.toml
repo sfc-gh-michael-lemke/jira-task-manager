@@ -1,0 +1,8 @@
+[project]
+name = "jira-task-manager"
+version = "0.1.0"
+description = "Jira task manager for RevOps workflows"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.0",
+]
